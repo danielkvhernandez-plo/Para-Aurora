@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Aurora 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ESTRELLAS -->
+    <div id="stars"></div>
+
+    <!-- SISTEMA SOLAR -->
+    <div id="solarSystem" class="screen hidden">
+
+        <div class="sun"></div>
+
+        <div class="orbit orbit1">
+            <div class="planet earth"></div>
+        </div>
+
+        <div class="orbit orbit2">
+            <div class="planet mars"></div>
+        </div>
+
+        <div class="orbit orbit3">
+            <div class="planet venus"></div>
+        </div>
+
+    </div>
+
+    <!-- PANTALLA DE BIENVENIDA -->
+    <section id="welcome" class="screen active">
+
+        <h3>
+            Para la niña más hermosa del universo ✨
+        </h3>
+
+        <h1>
+            Aurora ❤️
+        </h1>
+
+        <p>
+            Hay un pequeño universo que hice especialmente para ti...
+        </p>
+
+        <button id="enterBtn">
+            Entrar 🌸
+        </button>
+
+    </section>
+
+    <!-- SOBRE -->
+    <div id="envelopeScreen" class="screen">
+
+    <div class="envelope" id="openLetter">
+
+        <div class="top"></div>
+
+        <div class="bottom"></div>
+
+        <div class="heart">❤️</div>
+
+    </div>
+
+    <h2>Haz clic para abrir mi carta</h2>
+
+</div>
+
+    <!-- CARTA -->
+    <section id="letterScreen" class="screen">
+
+    <div class="letter">
+
+        <h2>Para mi hermosa Aurora ❤️</h2>
+
+        <p id="letterText"></p>
+
+        <button id="nextPhoto">
+            Ver un recuerdo 📸
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- FOTO -->
+    <section id="photoScreen" class="screen">
+
+        <img src="aurora.jpg" alt="Aurora" id="photo">
+
+        <h2>
+            Eres la razón de muchas de mis sonrisas ❤️
+        </h2>
+
+    </section>
+
+    <!-- CONTADOR -->
+    <section id="counterScreen" class="screen">
+
+        <h2>
+            Nuestro tiempo juntos
+        </h2>
+
+        <div id="counter"></div>
+
+    </section>
+
+    <section id="finalScreen" class="screen">
+
+    <div class="final-message">
+
+        <h1 id="finalText"></h1>
+
+    </div>
+
+</section>
+
+</section>
+
+    <!-- AUDIO -->
+    <audio id="music" loop>
+
+        <source src="music.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

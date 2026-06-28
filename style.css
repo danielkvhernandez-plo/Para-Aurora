@@ -1,0 +1,564 @@
+/*=================================
+    PROYECTO PARA AURORA ❤️
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    overflow:hidden;
+
+    background:#060816;
+
+    color:white;
+
+}
+
+/*=============================
+      FONDO
+=============================*/
+
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+        to bottom,
+        #090b2e,
+        #180c39,
+        #2a0d47,
+        #45125d
+    );
+
+    overflow:hidden;
+
+    z-index:-10;
+
+}
+
+/*=============================
+      PANTALLAS
+=============================*/
+
+.screen{
+
+    position:absolute;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+.screen.active{
+
+    display:flex;
+
+}
+
+/*=============================
+      BIENVENIDA
+=============================*/
+
+#welcome h3{
+
+    font-size:28px;
+
+    font-weight:300;
+
+    margin-bottom:15px;
+
+}
+
+#welcome h1{
+
+    font-size:85px;
+
+    color:#ff7ab6;
+
+    text-shadow:
+    0 0 10px hotpink,
+    0 0 25px hotpink,
+    0 0 45px deeppink;
+
+    margin-bottom:20px;
+
+}
+
+#welcome p{
+
+    max-width:700px;
+
+    line-height:1.7;
+
+    font-size:22px;
+
+    margin-bottom:40px;
+
+}
+
+button{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff5ea8;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+/*=================================
+    ESTRELLAS
+==================================*/
+
+.star{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    background:white;
+
+    animation:twinkle infinite alternate;
+
+}
+
+@keyframes twinkle{
+
+    from{
+
+        opacity:.2;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1.3);
+
+    }
+
+}
+
+/*=================================
+    SISTEMA SOLAR
+==================================*/
+
+#solarSystem{
+
+    position:absolute;
+
+    inset:0;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.sun{
+
+    position:absolute;
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    background:#FFD54F;
+
+    box-shadow:
+    0 0 30px #FFD54F,
+    0 0 70px orange,
+    0 0 120px gold;
+
+}
+
+.orbit{
+
+    position:absolute;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:50%;
+
+}
+
+.orbit1{
+
+    width:220px;
+    height:220px;
+
+    animation:orbit 8s linear infinite;
+
+}
+
+.orbit2{
+
+    width:340px;
+    height:340px;
+
+    animation:orbit 14s linear infinite;
+
+}
+
+.orbit3{
+
+    width:470px;
+    height:470px;
+
+    animation:orbit 20s linear infinite;
+
+}
+
+.planet{
+
+    position:absolute;
+
+    top:-10px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    border-radius:50%;
+
+}
+
+.earth{
+
+    width:18px;
+    height:18px;
+    background:#56c8ff;
+
+}
+
+.mars{
+
+    width:15px;
+    height:15px;
+    background:#ff7547;
+
+}
+
+.venus{
+
+    width:22px;
+    height:22px;
+    background:#ffe29a;
+
+}
+
+@keyframes orbit{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+/*==========================
+    SOBRE
+==========================*/
+
+#envelopeScreen{
+
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+
+}
+
+.envelope{
+
+    position:relative;
+    width:220px;
+    height:140px;
+    cursor:pointer;
+    transition:.4s;
+
+}
+
+.envelope:hover{
+
+    transform:scale(1.08);
+
+}
+
+.bottom{
+
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:#ff7eb9;
+    border-radius:10px;
+
+}
+
+.top{
+
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:#ff94c8;
+    clip-path:polygon(0 0,100% 0,50% 55%);
+    transform-origin:top;
+    transition:.6s;
+
+}
+
+.heart{
+
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:48px;
+
+}
+/*==========================
+        CARTA
+==========================*/
+
+.letter{
+
+    width:700px;
+    max-width:90%;
+
+    background:white;
+
+    color:#444;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    line-height:1.8;
+
+    box-shadow:0 0 40px rgba(255,105,180,.5);
+
+}
+
+.letter h2{
+
+    color:#ff4f9a;
+
+    margin-bottom:25px;
+
+}
+
+#letterText{
+
+    min-height:230px;
+
+    font-size:20px;
+
+    white-space:pre-line;
+
+}
+
+#nextPhoto{
+
+    margin-top:30px;
+
+    display:none;
+
+}
+/*=========================
+        FOTO
+=========================*/
+
+#photo{
+
+    width:300px;
+
+    max-width:80%;
+
+    border:8px solid white;
+
+    border-radius:18px;
+
+    box-shadow:0 0 35px rgba(255,255,255,.4);
+
+    margin-bottom:25px;
+
+    animation:photoAppear 1s ease;
+
+}
+
+#photoScreen h2{
+
+    max-width:700px;
+
+    font-size:28px;
+
+    color:#ffd7ea;
+
+}
+
+@keyframes photoAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+/*=========================
+      CONTADOR
+=========================*/
+
+#counter{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+#counter h1{
+
+    font-size:60px;
+
+    color:#ff7eb9;
+
+}
+
+#counter p{
+
+    font-size:20px;
+
+}
+/*=========================
+      FINAL
+=========================*/
+
+#finalScreen{
+
+    background:rgba(0,0,0,.55);
+
+}
+
+.final-message{
+
+    max-width:700px;
+
+    padding:40px;
+
+}
+
+.final-message h1{
+
+    font-size:48px;
+
+    color:#ff8fc5;
+
+    margin-bottom:25px;
+
+}
+
+.final-message h2{
+
+    font-size:34px;
+
+    margin-bottom:25px;
+
+}
+
+.final-message p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.final-message h3{
+
+    color:#ffd1e8;
+
+}
+ 
+#finalText{
+
+    white-space: pre-line;
+
+    font-size: 28px;
+
+    line-height: 1.6;
+
+    color: #ffd9ec;
+
+    text-shadow: 0 0 15px hotpink;
+
+    max-width: 800px;
+
+    margin: auto;
+
+    padding: 20px;
+}

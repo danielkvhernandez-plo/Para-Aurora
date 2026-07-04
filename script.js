@@ -53,7 +53,7 @@ const letterScreen=document.getElementById("letterScreen");
 const letterText=document.getElementById("letterText");
 const nextPhoto=document.getElementById("nextPhoto");
 
-const message=`Hola mi hermosa Aurora ❤️
+const message=`Hola Aurora ❤️
 
 Si estás leyendo esto es porque llegaste hasta el corazón de este pequeño universo.
 
@@ -65,7 +65,7 @@ Espero seguir creando muchos recuerdos contigo.
 
 Con muchísimo cariño...
 
-Josué Daniel ❤️`;
+Dany ❤️`;
 
 openLetter.addEventListener("click",()=>{
 
@@ -261,7 +261,7 @@ Te quiero muchísimo. ❤️
 
 Con todo mi cariño...
 
-Josué Daniel`;
+Dany`;
 
 function typeFinalMessage(){
 

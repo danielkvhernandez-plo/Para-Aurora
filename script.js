@@ -123,14 +123,22 @@ nextPhoto.addEventListener("click", () => {
         // Espera 10 segundos viendo el contador
         setTimeout(()=>{
 
-            // Mensaje antes del final
-            counter.innerHTML = `
-                <h2 style="grid-column:1 / -1; font-size:38px; color:#ffd1e8;">
-                    Si llegaste hasta aquí...
-                    <br><br>
-                    Gracias por leer mi corazón ❤️
-                </h2>
-            `;
+           // Mensaje antes del final
+
+clearInterval(counterInterval);
+
+counter.innerHTML = `
+    <h2 style="
+        grid-column:1 / -1;
+        font-size:38px;
+        color:#ffd1e8;
+        line-height:1.6;
+    ">
+        Si llegaste hasta aquí...
+        <br><br>
+        Gracias por leer mi corazón ❤️
+    </h2>
+`;
 
             // Espera 4 segundos con el mensaje
             setTimeout(()=>{
@@ -190,7 +198,7 @@ function updateCounter(){
 
 }
 
-setInterval(updateCounter,1000);
+const counterInterval = setInterval(updateCounter,1000);
 updateCounter();
 
 //=========================
@@ -198,14 +206,6 @@ updateCounter();
 //=========================
 
 const finalScreen=document.getElementById("finalScreen");
-
-function showFinal(){
-
-    showScreen(finalScreen);
-
-    createHearts();
-
-}
 
 function createHearts(){
 
